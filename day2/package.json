@@ -4,8 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "part1": "node part1.ts",
-    "part2": "node part2.ts"
+    "main": "node main.ts"
   },
   "keywords": [],
   "author": "",
