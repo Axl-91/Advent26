@@ -9,6 +9,7 @@ It's that time of the year...
 |    Day    |  Part 1  |  Part 2  |     Language     |
 | :-------: | :------: | :------: | :--------------: |
 |     1     |    ✔️    |    ✔️    |     Python       |
+|     2     |    ✔️    |          |       TS         |
 
 
 </div>
