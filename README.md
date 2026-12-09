@@ -13,5 +13,6 @@ I'm solving the challenges in different programming languages to practice and ex
 | 1 | ✅ | ✅ | Python |
 | 2 | ✅ | ✅ | TypeScript |
 | 3 | ✅ | ✅ | C++ |
+| 4 | ✅ | — | Rust |
 
 </div>
