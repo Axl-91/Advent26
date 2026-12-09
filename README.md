@@ -14,5 +14,13 @@ I'm solving the challenges in different programming languages to practice and ex
 | 2 | ✅ | ✅ | TypeScript |
 | 3 | ✅ | ✅ | C++ |
 | 4 | ✅ | — | Rust |
+| 5 | — |	 — | Zig |
+| 6 | — | — | Elixir |
+| 7 | — | — | Kotlin |
+| 8 | — | — | Go |
+| 9 | — | — | Nim |
+| 10 | — | — | Haskell |
+| 11 | — | — | Ruby |
+| 12 | — | — | Julia |
 
 </div>
