@@ -14,7 +14,7 @@ I'm solving the challenges in different programming languages to practice and ex
 | 2 | ✅ | ✅ | TypeScript |
 | 3 | ✅ | ✅ | C++ |
 | 4 | ✅ | ✅ | Rust |
-| 5 | — |	 — | Zig |
+| 5 | — |	 — | OCaml |
 | 6 | — | — | Elixir |
 | 7 | — | — | Kotlin |
 | 8 | — | — | Go |
