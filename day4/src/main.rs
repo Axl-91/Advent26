@@ -43,8 +43,11 @@ fn main() {
     let input_data = read_to_string("input").expect("Failure at read");
 
     let barcodes: Vec<&str> = input_data.lines().collect();
+    let barcode_integrade = barcodes.join("");
 
     let part1_result = get_total_amount_instr(barcodes);
+    let part2_result = get_total_amount_instr(vec![&barcode_integrade]);
 
-    println!("Part1: {:?}", part1_result)
+    println!("Part1: {:?}", part1_result);
+    println!("Part2: {:?}", part2_result);
 }
